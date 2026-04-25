@@ -3,7 +3,7 @@
 A full-stack Next.js app with secure authentication, posts, and comments.
 
 ## 👨‍💻 Author
-**Dramane Traore** - UID: `24BCY70270`
+**kenyi oliver** - UID: `24BCY70263`
 
 ---
 
